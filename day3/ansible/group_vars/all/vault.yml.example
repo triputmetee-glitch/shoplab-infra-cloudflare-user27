@@ -1,0 +1,3 @@
+---
+# ขั้นเริ่มต้น Day 3: cp เป็น vault.yml → sed แทน CHANGE_ME ด้วยรหัสสุ่ม → ansible-vault encrypt
+vault_shop_db_password: CHANGE_ME
